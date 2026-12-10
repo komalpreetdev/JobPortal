@@ -172,18 +172,6 @@ npm run dev
 
 ---
 
-## 💡 Future Improvements
-
-- Redux Toolkit
-- Backend Integration
-- Notifications
-- Due Dates
-- Search & Filters
-- Team Collaboration
-- API Integration
-
----
-
 ## 🎯 What I Learned
 
 This project helped me strengthen my understanding of:
