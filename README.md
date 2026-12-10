@@ -1,173 +1,228 @@
-# 📊 JobPortal – Find Your Next Opportunity
+# 💼 JobPortal – Find Your Next Opportunity
 
-**JobPortal** is a responsive job portal application built with **React**. It provides a user-friendly platform where job seekers can explore job opportunities, discover companies, save their favourite jobs, and manage their job applications.
+A modern and responsive **Job Portal Application** built with **React.js** that helps job seekers explore job opportunities, discover companies, save their favourite jobs, and manage their job applications.
+
+The application includes user authentication, job searching and filtering, company listings, job details, saved jobs, application tracking, user profile management, and persistent state management using Redux Toolkit and Redux Persist.
 
 ---
 
 ## 🚀 Live Demo
 
-> **Live Demo:** https://project-management-app-alpha-sooty.vercel.app/login
+> **Live Demo:** Not deployed yet.
 
 ---
 
 ## 📸 Screenshots
 
+<!-- Add your project screenshots inside a screenshots folder and update these paths. -->
 
-## Login
+## Home Page
 
-![Login](./screenshots/login.png)
+<!-- ![Home](./screenshots/home.png) -->
 
-## Dashboard
+## Login & Register
 
-![Dashboard](./screenshots/dashboard.png)
+<!-- ![Login](./screenshots/login.png) -->
 
-## Projects
+## All Jobs
 
-![Projects](./screenshots/projects.png)
+<!-- ![All Jobs](./screenshots/all-jobs.png) -->
 
-## Tasks
+## Companies
 
-![Tasks](./screenshots/tasks.png)
+<!-- ![Companies](./screenshots/companies.png) -->
 
-## Kanban
+## Job Details
 
-![Kanban](./screenshots/kanban.png)
+<!-- ![Job Details](./screenshots/job-details.png) -->
 
-## Settings
+## Saved Jobs
 
-![Settings](./screenshots/settings.png)
+<!-- ![Saved Jobs](./screenshots/saved-jobs.png) -->
 
-## Profile
+## My Applications
 
-![Profile](./screenshots/profile.png)
+<!-- ![My Applications](./screenshots/my-applications.png) -->
 
+## My Profile
 
+<!-- ![My Profile](./screenshots/my-profile.png) -->
+
+## Mobile Responsive Design
+
+<!-- ![Mobile View](./screenshots/mobile-view.png) -->
 
 ---
 
 ## ✨ Features
 
-### 📊 Dashboard
-- Display total projects
-- Display total tasks
-- Display completed tasks
-- Pie Chart (Tasks by Status)
-- Bar Chart (Project Analytics)
+### 🏠 Home Page
+- Responsive landing page.
+- Display total available jobs.
+- Display total registered candidates.
+- Display total companies.
+- Featured job listings.
+- Featured companies section.
+- Why Choose Us section.
 
-### 📁 Project Management
-- Create Project
-- Edit Project
-- Delete Project
+### 🔐 User Authentication
+- User Registration.
+- User Login.
+- Logout functionality.
+- Persistent authentication state.
+- Protected routes for authenticated users.
+- Redirect users to their originally requested page after login.
 
-### ✅ Task Management
-- Create Task
-- Edit Task
-- Delete Task
-- Assign Task to Project
-- Update Task Status
+### 🔍 Job Search & Filtering
+- Browse available job opportunities.
+- Search jobs by keywords.
+- Filter jobs by location.
+- Filter jobs by job category.
+- View jobs posted by specific companies.
 
-### 📋 Kanban Board
-- Display tasks by status
-- Todo Column
-- In Progress Column
-- Done Column
-- Drag & Drop support
+### 🏢 Company Management
+- Explore available companies.
+- View company information.
+- Browse jobs posted by individual companies.
 
-### 👤 Profile
-- Update profile photo
-- Update user name
-- Update email
-- Store profile information in Local Storage
+### 💼 Job Details
+- View detailed job descriptions.
+- Display company information.
+- View job requirements and responsibilities.
+- Save and remove jobs from favourites.
+- Apply for available job opportunities.
 
-### ⚙️ Settings
-- Light/Dark Theme
-- Reset Application Data
+### ❤️ Saved Jobs
+- Save favourite job listings.
+- Remove saved jobs.
+- View all saved jobs.
+- Prevent duplicate saved job entries.
 
-### 💾 Data Persistence
-- Local Storage support
-- Projects persist after refresh
-- Tasks persist after refresh
-- User profile persists after refresh
-- Theme preference persists after refresh
+### 📝 Job Applications
+- Apply for jobs using an application form.
+- Submit personal information and resume details.
+- Prevent users from applying for the same job multiple times.
+- Track submitted applications.
+- View application status.
+- Withdraw submitted applications.
+
+### 👤 User Profile
+- View user profile information.
+- Update profile photo.
+- Update personal information.
+- Edit name, email, phone number, and location.
+
+### 💾 State Persistence
+- Redux Toolkit for centralized state management.
+- Redux Persist for maintaining application state.
+- Persist user registration and authentication information.
+- Maintain application data across page reloads.
+- Persist saved jobs and other configured Redux state.
 
 ### 📱 Responsive Design
-- Desktop
-- Tablet
-- Mobile
+- Desktop.
+- Tablet.
+- Mobile.
+- Responsive navigation.
+- Mobile-friendly job filters.
+- Responsive job cards and layouts.
 
 ---
 
 ## 🛠️ Tech Stack
 
-- React.js
-- Vite
-- React Router DOM
-- Context API
-- Bootstrap 5
-- Recharts
-- React Icons
-- CSS3
-- Local Storage
+- **React 19** – Building user interfaces.
+- **JavaScript (ES6+)** – Application logic and functionality.
+- **TypeScript** – Type safety in Redux store and selected feature files.
+- **Vite** – Development environment and build tool.
+- **Tailwind CSS v4** – Responsive styling and UI design.
+- **Redux Toolkit** – Centralized state management.
+- **Redux Persist** – Persisting Redux state across page reloads.
+- **React Router v7** – Client-side routing and navigation.
+- **React Icons** – Icons and visual elements.
+- **React Multi Carousel** – Responsive carousel components.
+- **HTML5 & CSS3** – Application structure and styling.
 
 ---
 
 ## 📂 Folder Structure
 
 ```text
-
-project-management-app/
+JobPortal/
 │
 ├── public/
-├── screenshots/
+│
 ├── src/
+│   ├── app/
+│   │
 │   ├── assets/
+│   │
 │   ├── components/
-│   │   ├── context/
-│   │   ├── dashboard/
-│   │   ├── kanban/
-│   │   ├── layout/
-│   │   ├── login/
-│   │   ├── myProfile/
-│   │   ├── projects/
-│   │   ├── settings/
-│   │   └── tasks/
+│   │
+│   ├── features/
+│   │   ├── applications/
+│   │   ├── auth/
+│   │   ├── jobs/
+│   │   └── savedJobs/
+│   │
 │   ├── pages/
-│   ├── App.jsx
+│   │   ├── AllJobs.jsx
+│   │   ├── Application.jsx
+│   │   ├── Companies.jsx
+│   │   ├── Home.jsx
+│   │   ├── Login.jsx
+│   │   ├── MyApplications.jsx
+│   │   ├── MyProfile.jsx
+│   │   ├── Register.jsx
+│   │   └── SavedJobs.jsx
+│   │
+│   ├── popups/
+│   │
+│   ├── App.tsx
+│   ├── index.css
 │   └── main.jsx
 │
+├── index.html
 ├── package.json
-├── README.md
-└── vite.config.js
-
-
+├── package-lock.json
+├── vite.config.ts
+└── README.md
 ```
 
 ---
 
 ## ⚙️ Installation
 
-Clone the repository
+### Clone the repository
 
 ```bash
-git clone https://github.com/komalpreetdev/project-management-app.git
+git clone https://github.com/KomalpreetDev/JobPortal.git
 ```
 
-Go to project folder
+### Go to project folder
 
 ```bash
-cd project-management-app
+cd JobPortal
 ```
 
-Install dependencies
+### Install dependencies
 
 ```bash
 npm install
 ```
 
-Run the application
+### Run the application
 
 ```bash
 npm run dev
+```
+
+Open the local URL provided by Vite in your browser.
+
+### Create production build
+
+```bash
+npm run build
 ```
 
 ---
@@ -176,17 +231,21 @@ npm run dev
 
 This project helped me strengthen my understanding of:
 
-- React Components
-- React Hooks
-- Context API
-- React Router
-- CRUD Operations
-- State Management
-- Local Storage
-- Kanban Board Implementation
-- Data Visualization using Recharts
-- Responsive Design
-- Component Reusability
+- React Components and Props.
+- React Hooks and State Management.
+- JavaScript and TypeScript.
+- Redux Toolkit and Redux Slices.
+- Redux Persist.
+- React Router and Protected Routes.
+- User Authentication and Authorization Flow.
+- CRUD Operations.
+- Search and Filtering Functionality.
+- Managing User-Specific Data.
+- Form Handling and Validation.
+- Responsive Web Design using Tailwind CSS.
+- Component Reusability.
+- State Persistence.
+- Managing Complex Application State.
 
 ---
 
@@ -194,14 +253,10 @@ This project helped me strengthen my understanding of:
 
 **Komalpreet Singh**
 
-- GitHub:
-https://github.com/komalpreetdev
-
-- LinkedIn:
-https://www.linkedin.com/in/komalpreet-singh-5402a8169/
+- GitHub: https://github.com/KomalpreetDev
 
 ---
 
 ## 📄 License
 
-This project is licensed under the MIT License.
+No license specified.
