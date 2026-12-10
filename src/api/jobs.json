@@ -1,0 +1,572 @@
+[
+  {
+    "id": "1",
+    "title": "Senior React Developer",
+    "category": "Frontend Development",
+    "type": "Full-Time",
+    "location": "Delhi, India",
+    "remote": true,
+    "experience": "3-5 Years",
+    "salary": "₹12L - ₹18L",
+    "company": {
+      "id": "c1",
+      "name": "TechNova",
+      "logo": "https://ui-avatars.com/api/?name=TechNova&background=0F766E&color=fff",
+      "description": "A technology company building modern web and cloud applications."
+    },
+    "skills": ["React", "TypeScript", "Redux Toolkit", "Tailwind CSS"],
+    "description": "We are looking for a Senior React Developer to build scalable and modern web applications.",
+    "postedDate": "2026-09-22"
+  },
+  {
+    "id": "2",
+    "title": "Frontend Developer",
+    "category": "Frontend Development",
+    "type": "Full-Time",
+    "location": "Bangalore, India",
+    "remote": false,
+    "experience": "2-4 Years",
+    "salary": "₹8L - ₹14L",
+    "company": {
+      "id": "c2",
+      "name": "CloudWorks",
+      "logo": "https://ui-avatars.com/api/?name=CloudWorks&background=2563EB&color=fff",
+      "description": "CloudWorks delivers cloud-based software solutions for businesses."
+    },
+    "skills": ["React", "JavaScript", "HTML", "CSS"],
+    "description": "Join our frontend team and help create responsive and user-friendly web applications.",
+    "postedDate": "2026-09-21"
+  },
+  {
+    "id": "3",
+    "title": "UI/UX Designer",
+    "category": "Design",
+    "type": "Full-Time",
+    "location": "Mumbai, India",
+    "remote": true,
+    "experience": "2-4 Years",
+    "salary": "₹7L - ₹12L",
+    "company": {
+      "id": "c3",
+      "name": "Creative Labs",
+      "logo": "https://ui-avatars.com/api/?name=Creative+Labs&background=9333EA&color=fff",
+      "description": "A creative digital agency focused on user-centered experiences."
+    },
+    "skills": ["Figma", "UI Design", "UX Research", "Prototyping"],
+    "description": "Design intuitive digital experiences and collaborate with developers and product teams.",
+    "postedDate": "2026-09-20"
+  },
+  {
+    "id": "4",
+    "title": "Node.js Developer",
+    "category": "Backend Development",
+    "type": "Full-Time",
+    "location": "Hyderabad, India",
+    "remote": true,
+    "experience": "2-5 Years",
+    "salary": "₹9L - ₹15L",
+    "company": {
+      "id": "c4",
+      "name": "CodeSphere",
+      "logo": "https://ui-avatars.com/api/?name=CodeSphere&background=EA580C&color=fff",
+      "description": "CodeSphere develops enterprise software and API solutions."
+    },
+    "skills": ["Node.js", "Express", "MongoDB", "REST API"],
+    "description": "Develop scalable backend services and REST APIs for our growing platform.",
+    "postedDate": "2026-09-19"
+  },
+  {
+    "id": "5",
+    "title": "Full Stack Developer",
+    "category": "Full Stack Development",
+    "type": "Full-Time",
+    "location": "Pune, India",
+    "remote": false,
+    "experience": "3-6 Years",
+    "salary": "₹12L - ₹20L",
+    "company": {
+      "id": "c5",
+      "name": "InnoSoft",
+      "logo": "https://ui-avatars.com/api/?name=InnoSoft&background=0891B2&color=fff",
+      "description": "InnoSoft creates innovative software products for global clients."
+    },
+    "skills": ["React", "Node.js", "MongoDB", "TypeScript"],
+    "description": "Work across frontend and backend systems to build complete web applications.",
+    "postedDate": "2026-09-18"
+  },
+  {
+    "id": "6",
+    "title": "Java Developer",
+    "category": "Backend Development",
+    "type": "Full-Time",
+    "location": "Noida, India",
+    "remote": false,
+    "experience": "3-5 Years",
+    "salary": "₹10L - ₹16L",
+    "company": {
+      "id": "c6",
+      "name": "FinEdge",
+      "logo": "https://ui-avatars.com/api/?name=FinEdge&background=16A34A&color=fff",
+      "description": "FinEdge builds technology solutions for financial institutions."
+    },
+    "skills": ["Java", "Spring Boot", "SQL", "Microservices"],
+    "description": "Build reliable backend services for our financial technology platform.",
+    "postedDate": "2026-09-18"
+  },
+  {
+    "id": "7",
+    "title": "Junior React Developer",
+    "category": "Frontend Development",
+    "type": "Full-Time",
+    "location": "Gurgaon, India",
+    "remote": true,
+    "experience": "0-2 Years",
+    "salary": "₹4L - ₹7L",
+    "company": {
+      "id": "c7",
+      "name": "WebCraft",
+      "logo": "https://ui-avatars.com/api/?name=WebCraft&background=7C3AED&color=fff",
+      "description": "WebCraft specializes in modern web development and digital products."
+    },
+    "skills": ["React", "JavaScript", "CSS", "Git"],
+    "description": "An excellent opportunity for a junior developer to work on modern React applications.",
+    "postedDate": "2026-09-17"
+  },
+  {
+    "id": "8",
+    "title": "DevOps Engineer",
+    "category": "DevOps",
+    "type": "Full-Time",
+    "location": "Chennai, India",
+    "remote": true,
+    "experience": "3-6 Years",
+    "salary": "₹11L - ₹18L",
+    "company": {
+      "id": "c8",
+      "name": "ScaleCloud",
+      "logo": "https://ui-avatars.com/api/?name=ScaleCloud&background=1D4ED8&color=fff",
+      "description": "ScaleCloud helps companies build secure and scalable cloud infrastructure."
+    },
+    "skills": ["AWS", "Docker", "Kubernetes", "CI/CD"],
+    "description": "Manage cloud infrastructure and improve deployment pipelines across engineering teams.",
+    "postedDate": "2026-09-17"
+  },
+  {
+    "id": "9",
+    "title": "Product Designer",
+    "category": "Design",
+    "type": "Full-Time",
+    "location": "Delhi, India",
+    "remote": false,
+    "experience": "3-5 Years",
+    "salary": "₹10L - ₹16L",
+    "company": {
+      "id": "c9",
+      "name": "PixelWorks",
+      "logo": "https://ui-avatars.com/api/?name=PixelWorks&background=DB2777&color=fff",
+      "description": "PixelWorks designs digital products for startups and global brands."
+    },
+    "skills": ["Figma", "Design Systems", "UX", "Prototyping"],
+    "description": "Create product experiences that are simple, accessible and delightful to use.",
+    "postedDate": "2026-09-16"
+  },
+  {
+    "id": "10",
+    "title": "Python Developer",
+    "category": "Backend Development",
+    "type": "Contract",
+    "location": "Kolkata, India",
+    "remote": true,
+    "experience": "2-5 Years",
+    "salary": "₹8L - ₹14L",
+    "company": {
+      "id": "c10",
+      "name": "DataBridge",
+      "logo": "https://ui-avatars.com/api/?name=DataBridge&background=CA8A04&color=fff",
+      "description": "DataBridge develops data-driven software and analytics platforms."
+    },
+    "skills": ["Python", "Django", "PostgreSQL", "REST API"],
+    "description": "Develop backend applications and APIs using Python and Django.",
+    "postedDate": "2026-09-16"
+  },
+  {
+    "id": "11",
+    "title": "Mobile App Developer",
+    "category": "Mobile Development",
+    "type": "Full-Time",
+    "location": "Mumbai, India",
+    "remote": true,
+    "experience": "2-5 Years",
+    "salary": "₹9L - ₹15L",
+    "company": {
+      "id": "c11",
+      "name": "AppForge",
+      "logo": "https://ui-avatars.com/api/?name=AppForge&background=0E7490&color=fff",
+      "description": "AppForge creates mobile applications for consumer and enterprise markets."
+    },
+    "skills": ["React Native", "JavaScript", "iOS", "Android"],
+    "description": "Build cross-platform mobile applications used by thousands of customers.",
+    "postedDate": "2026-09-15"
+  },
+  {
+    "id": "12",
+    "title": "Data Analyst",
+    "category": "Data Science",
+    "type": "Full-Time",
+    "location": "Bangalore, India",
+    "remote": false,
+    "experience": "1-3 Years",
+    "salary": "₹6L - ₹10L",
+    "company": {
+      "id": "c12",
+      "name": "InsightWorks",
+      "logo": "https://ui-avatars.com/api/?name=InsightWorks&background=4F46E5&color=fff",
+      "description": "InsightWorks helps organizations turn data into business decisions."
+    },
+    "skills": ["SQL", "Python", "Excel", "Power BI"],
+    "description": "Analyze business data and create reports that support important decisions.",
+    "postedDate": "2026-09-15"
+  },
+  {
+    "id": "13",
+    "title": "Machine Learning Engineer",
+    "category": "Data Science",
+    "type": "Full-Time",
+    "location": "Hyderabad, India",
+    "remote": true,
+    "experience": "3-6 Years",
+    "salary": "₹14L - ₹22L",
+    "company": {
+      "id": "c13",
+      "name": "AI Labs",
+      "logo": "https://ui-avatars.com/api/?name=AI+Labs&background=7E22CE&color=fff",
+      "description": "AI Labs builds machine learning products for enterprise customers."
+    },
+    "skills": ["Python", "TensorFlow", "Machine Learning", "SQL"],
+    "description": "Build and deploy machine learning models for real-world business problems.",
+    "postedDate": "2026-09-14"
+  },
+  {
+    "id": "14",
+    "title": "QA Automation Engineer",
+    "category": "Testing",
+    "type": "Full-Time",
+    "location": "Pune, India",
+    "remote": false,
+    "experience": "2-5 Years",
+    "salary": "₹7L - ₹12L",
+    "company": {
+      "id": "c14",
+      "name": "QualityFirst",
+      "logo": "https://ui-avatars.com/api/?name=QualityFirst&background=15803D&color=fff",
+      "description": "QualityFirst provides software testing and quality engineering services."
+    },
+    "skills": ["Selenium", "Cypress", "JavaScript", "Jest"],
+    "description": "Create automated tests and help engineering teams deliver reliable software.",
+    "postedDate": "2026-09-14"
+  },
+  {
+    "id": "15",
+    "title": "Technical Project Manager",
+    "category": "Management",
+    "type": "Full-Time",
+    "location": "Delhi, India",
+    "remote": false,
+    "experience": "5-8 Years",
+    "salary": "₹16L - ₹24L",
+    "company": {
+      "id": "c15",
+      "name": "NextGen Systems",
+      "logo": "https://ui-avatars.com/api/?name=NextGen+Systems&background=0369A1&color=fff",
+      "description": "NextGen Systems delivers enterprise technology solutions."
+    },
+    "skills": ["Agile", "Scrum", "Jira", "Project Management"],
+    "description": "Lead technology projects and coordinate engineering teams to deliver products on time.",
+    "postedDate": "2026-09-13"
+  },
+  {
+    "id": "16",
+    "title": "Digital Marketing Specialist",
+    "category": "Marketing",
+    "type": "Full-Time",
+    "location": "Jaipur, India",
+    "remote": true,
+    "experience": "2-4 Years",
+    "salary": "₹5L - ₹9L",
+    "company": {
+      "id": "c16",
+      "name": "GrowthHub",
+      "logo": "https://ui-avatars.com/api/?name=GrowthHub&background=EA580C&color=fff",
+      "description": "GrowthHub helps businesses grow through digital marketing strategies."
+    },
+    "skills": ["SEO", "Google Ads", "Analytics", "Content Marketing"],
+    "description": "Plan and execute digital marketing campaigns across multiple channels.",
+    "postedDate": "2026-09-13"
+  },
+  {
+    "id": "17",
+    "title": "Business Analyst",
+    "category": "Business",
+    "type": "Full-Time",
+    "location": "Ahmedabad, India",
+    "remote": false,
+    "experience": "2-5 Years",
+    "salary": "₹7L - ₹12L",
+    "company": {
+      "id": "c17",
+      "name": "BizCore",
+      "logo": "https://ui-avatars.com/api/?name=BizCore&background=92400E&color=fff",
+      "description": "BizCore provides consulting and technology solutions to growing businesses."
+    },
+    "skills": ["Business Analysis", "SQL", "Excel", "Jira"],
+    "description": "Work with stakeholders to understand requirements and improve business processes.",
+    "postedDate": "2026-09-12"
+  },
+  {
+    "id": "18",
+    "title": "Cybersecurity Analyst",
+    "category": "Cybersecurity",
+    "type": "Full-Time",
+    "location": "Noida, India",
+    "remote": true,
+    "experience": "2-5 Years",
+    "salary": "₹9L - ₹16L",
+    "company": {
+      "id": "c18",
+      "name": "SecureNet",
+      "logo": "https://ui-avatars.com/api/?name=SecureNet&background=1E293B&color=fff",
+      "description": "SecureNet provides cybersecurity solutions for modern businesses."
+    },
+    "skills": ["Network Security", "SIEM", "Linux", "Security"],
+    "description": "Monitor systems and help protect company infrastructure from security threats.",
+    "postedDate": "2026-09-12"
+  },
+  {
+    "id": "19",
+    "title": "Angular Developer",
+    "category": "Frontend Development",
+    "type": "Full-Time",
+    "location": "Chennai, India",
+    "remote": false,
+    "experience": "2-5 Years",
+    "salary": "₹8L - ₹14L",
+    "company": {
+      "id": "c19",
+      "name": "BrightApps",
+      "logo": "https://ui-avatars.com/api/?name=BrightApps&background=0369A1&color=fff",
+      "description": "BrightApps builds enterprise web applications and digital platforms."
+    },
+    "skills": ["Angular", "TypeScript", "RxJS", "HTML"],
+    "description": "Build responsive enterprise applications using Angular and TypeScript.",
+    "postedDate": "2026-09-11"
+  },
+  {
+    "id": "20",
+    "title": "Graphic Designer",
+    "category": "Design",
+    "type": "Part-Time",
+    "location": "Kochi, India",
+    "remote": true,
+    "experience": "1-3 Years",
+    "salary": "₹4L - ₹7L",
+    "company": {
+      "id": "c20",
+      "name": "DesignHouse",
+      "logo": "https://ui-avatars.com/api/?name=DesignHouse&background=BE185D&color=fff",
+      "description": "DesignHouse is a creative studio working with brands worldwide."
+    },
+    "skills": ["Photoshop", "Illustrator", "Figma", "Branding"],
+    "description": "Create visual designs for digital campaigns, websites and social media.",
+    "postedDate": "2026-09-11"
+  },
+  {
+    "id": "21",
+    "title": "Software Engineer",
+    "category": "Software Development",
+    "type": "Full-Time",
+    "location": "Bangalore, India",
+    "remote": true,
+    "experience": "2-5 Years",
+    "salary": "₹10L - ₹17L",
+    "company": {
+      "id": "c21",
+      "name": "CodeMatrix",
+      "logo": "https://ui-avatars.com/api/?name=CodeMatrix&background=4338CA&color=fff",
+      "description": "CodeMatrix develops scalable software products for global customers."
+    },
+    "skills": ["JavaScript", "Python", "Git", "SQL"],
+    "description": "Design, develop and maintain high-quality software applications.",
+    "postedDate": "2026-09-10"
+  },
+  {
+    "id": "22",
+    "title": "Product Manager",
+    "category": "Product Management",
+    "type": "Full-Time",
+    "location": "Mumbai, India",
+    "remote": false,
+    "experience": "5-8 Years",
+    "salary": "₹18L - ₹28L",
+    "company": {
+      "id": "c22",
+      "name": "Productly",
+      "logo": "https://ui-avatars.com/api/?name=Productly&background=0F766E&color=fff",
+      "description": "Productly builds software products used by businesses around the world."
+    },
+    "skills": ["Product Strategy", "Agile", "Analytics", "Roadmapping"],
+    "description": "Own product strategy and work closely with engineering and design teams.",
+    "postedDate": "2026-09-10"
+  },
+  {
+    "id": "23",
+    "title": "Cloud Engineer",
+    "category": "Cloud Computing",
+    "type": "Full-Time",
+    "location": "Hyderabad, India",
+    "remote": true,
+    "experience": "3-6 Years",
+    "salary": "₹12L - ₹20L",
+    "company": {
+      "id": "c23",
+      "name": "CloudPeak",
+      "logo": "https://ui-avatars.com/api/?name=CloudPeak&background=0284C7&color=fff",
+      "description": "CloudPeak provides cloud infrastructure and engineering solutions."
+    },
+    "skills": ["AWS", "Azure", "Terraform", "Docker"],
+    "description": "Design and maintain secure and scalable cloud infrastructure.",
+    "postedDate": "2026-09-09"
+  },
+  {
+    "id": "24",
+    "title": "Content Writer",
+    "category": "Content",
+    "type": "Full-Time",
+    "location": "Remote",
+    "remote": true,
+    "experience": "1-3 Years",
+    "salary": "₹4L - ₹8L",
+    "company": {
+      "id": "c24",
+      "name": "ContentCraft",
+      "logo": "https://ui-avatars.com/api/?name=ContentCraft&background=CA8A04&color=fff",
+      "description": "ContentCraft creates engaging content for technology companies."
+    },
+    "skills": ["Content Writing", "SEO", "Research", "Copywriting"],
+    "description": "Write engaging and informative content for websites and digital campaigns.",
+    "postedDate": "2026-09-09"
+  },
+  {
+    "id": "25",
+    "title": "React Native Developer",
+    "category": "Mobile Development",
+    "type": "Contract",
+    "location": "Pune, India",
+    "remote": true,
+    "experience": "2-4 Years",
+    "salary": "₹8L - ₹14L",
+    "company": {
+      "id": "c25",
+      "name": "MobileFirst",
+      "logo": "https://ui-avatars.com/api/?name=MobileFirst&background=059669&color=fff",
+      "description": "MobileFirst creates mobile experiences for startups and enterprises."
+    },
+    "skills": ["React Native", "React", "TypeScript", "Firebase"],
+    "description": "Develop cross-platform applications using React Native.",
+    "postedDate": "2026-09-08"
+  },
+  {
+    "id": "26",
+    "title": "HR Executive",
+    "category": "Human Resources",
+    "type": "Full-Time",
+    "location": "Gurgaon, India",
+    "remote": false,
+    "experience": "1-3 Years",
+    "salary": "₹4L - ₹7L",
+    "company": {
+      "id": "c26",
+      "name": "PeopleFirst",
+      "logo": "https://ui-avatars.com/api/?name=PeopleFirst&background=9333EA&color=fff",
+      "description": "PeopleFirst provides human resources and recruitment services."
+    },
+    "skills": ["Recruitment", "HR Operations", "Communication", "Hiring"],
+    "description": "Support recruitment and HR operations while helping build a great workplace.",
+    "postedDate": "2026-09-08"
+  },
+  {
+    "id": "27",
+    "title": "Database Administrator",
+    "category": "Database",
+    "type": "Full-Time",
+    "location": "Noida, India",
+    "remote": false,
+    "experience": "3-6 Years",
+    "salary": "₹9L - ₹15L",
+    "company": {
+      "id": "c27",
+      "name": "DataCore",
+      "logo": "https://ui-avatars.com/api/?name=DataCore&background=1D4ED8&color=fff",
+      "description": "DataCore provides database and enterprise data management solutions."
+    },
+    "skills": ["MySQL", "PostgreSQL", "Oracle", "SQL"],
+    "description": "Maintain databases and ensure high availability and performance.",
+    "postedDate": "2026-09-07"
+  },
+  {
+    "id": "28",
+    "title": "SEO Specialist",
+    "category": "Marketing",
+    "type": "Full-Time",
+    "location": "Ahmedabad, India",
+    "remote": true,
+    "experience": "2-4 Years",
+    "salary": "₹5L - ₹9L",
+    "company": {
+      "id": "c28",
+      "name": "SearchBoost",
+      "logo": "https://ui-avatars.com/api/?name=SearchBoost&background=EA580C&color=fff",
+      "description": "SearchBoost helps companies improve their online visibility."
+    },
+    "skills": ["SEO", "Google Analytics", "Keyword Research", "SEM"],
+    "description": "Develop SEO strategies and improve organic search performance.",
+    "postedDate": "2026-09-07"
+  },
+  {
+    "id": "29",
+    "title": "Technical Support Engineer",
+    "category": "IT Support",
+    "type": "Full-Time",
+    "location": "Chandigarh, India",
+    "remote": false,
+    "experience": "1-3 Years",
+    "salary": "₹5L - ₹8L",
+    "company": {
+      "id": "c29",
+      "name": "SupportPro",
+      "logo": "https://ui-avatars.com/api/?name=SupportPro&background=475569&color=fff",
+      "description": "SupportPro provides technical support services for software companies."
+    },
+    "skills": ["Linux", "Networking", "Troubleshooting", "Customer Support"],
+    "description": "Provide technical assistance and troubleshoot customer issues.",
+    "postedDate": "2026-09-06"
+  },
+  {
+    "id": "30",
+    "title": "Senior UI Developer",
+    "category": "Frontend Development",
+    "type": "Full-Time",
+    "location": "Delhi, India",
+    "remote": true,
+    "experience": "4-7 Years",
+    "salary": "₹12L - ₹19L",
+    "company": {
+      "id": "c30",
+      "name": "DigitalEdge",
+      "logo": "https://ui-avatars.com/api/?name=DigitalEdge&background=0F766E&color=fff",
+      "description": "DigitalEdge creates modern digital products for global organizations."
+    },
+    "skills": ["HTML", "CSS", "JavaScript", "React", "Tailwind CSS"],
+    "description": "Build high-quality responsive interfaces and collaborate with UX and engineering teams.",
+    "postedDate": "2026-09-06"
+  }
+]
