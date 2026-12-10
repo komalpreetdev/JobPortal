@@ -1,6 +1,6 @@
-# 📊 Project Management App
+# 📊 JobPortal – Find Your Next Opportunity
 
-A modern **Project Management App** built with **React.js** that helps users manage projects and tasks efficiently. The application includes project and task management, a Kanban board, analytics, user profile, settings, and persistent data storage using Local Storage.
+**JobPortal** is a responsive job portal application built with **React**. It provides a user-friendly platform where job seekers can explore job opportunities, discover companies, save their favourite jobs, and manage their job applications.
 
 ---
 
