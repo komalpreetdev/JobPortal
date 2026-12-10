@@ -1,8 +1,0 @@
-task for 27/11/2026
-
-1. Login redirect to the originally requested page. (done)
-2. Complete form validation.(done)
-3. Responsive testing.
-4. Confirmation before withdrawing applications. (done)
-5. Test all routes after refreshing the browser.(done)
-6. Test multiple user accounts to ensure saved jobs and applications remain user-specific. (done)
