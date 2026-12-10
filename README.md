@@ -1,75 +1,219 @@
-**JobPortal – Find Your Next Opportunity**
+# 📊 Project Management App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern **Project Management App** built with **React.js** that helps users manage projects and tasks efficiently. The application includes project and task management, a Kanban board, analytics, user profile, settings, and persistent data storage using Local Storage.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Live Demo
 
-## React Compiler
+> **Live Demo:** https://project-management-app-alpha-sooty.vercel.app/login
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 📸 Screenshots
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## Login
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+![Login](./screenshots/login.png)
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+## Dashboard
+
+![Dashboard](./screenshots/dashboard.png)
+
+## Projects
+
+![Projects](./screenshots/projects.png)
+
+## Tasks
+
+![Tasks](./screenshots/tasks.png)
+
+## Kanban
+
+![Kanban](./screenshots/kanban.png)
+
+## Settings
+
+![Settings](./screenshots/settings.png)
+
+## Profile
+
+![Profile](./screenshots/profile.png)
+
+
+
+---
+
+## ✨ Features
+
+### 📊 Dashboard
+- Display total projects
+- Display total tasks
+- Display completed tasks
+- Pie Chart (Tasks by Status)
+- Bar Chart (Project Analytics)
+
+### 📁 Project Management
+- Create Project
+- Edit Project
+- Delete Project
+
+### ✅ Task Management
+- Create Task
+- Edit Task
+- Delete Task
+- Assign Task to Project
+- Update Task Status
+
+### 📋 Kanban Board
+- Display tasks by status
+- Todo Column
+- In Progress Column
+- Done Column
+- Drag & Drop support
+
+### 👤 Profile
+- Update profile photo
+- Update user name
+- Update email
+- Store profile information in Local Storage
+
+### ⚙️ Settings
+- Light/Dark Theme
+- Reset Application Data
+
+### 💾 Data Persistence
+- Local Storage support
+- Projects persist after refresh
+- Tasks persist after refresh
+- User profile persists after refresh
+- Theme preference persists after refresh
+
+### 📱 Responsive Design
+- Desktop
+- Tablet
+- Mobile
+
+---
+
+## 🛠️ Tech Stack
+
+- React.js
+- Vite
+- React Router DOM
+- Context API
+- Bootstrap 5
+- Recharts
+- React Icons
+- CSS3
+- Local Storage
+
+---
+
+## 📂 Folder Structure
+
+```text
+
+project-management-app/
+│
+├── public/
+├── screenshots/
+├── src/
+│   ├── assets/
+│   ├── components/
+│   │   ├── context/
+│   │   ├── dashboard/
+│   │   ├── kanban/
+│   │   ├── layout/
+│   │   ├── login/
+│   │   ├── myProfile/
+│   │   ├── projects/
+│   │   ├── settings/
+│   │   └── tasks/
+│   ├── pages/
+│   ├── App.jsx
+│   └── main.jsx
+│
+├── package.json
+├── README.md
+└── vite.config.js
+
 
 ```
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
+---
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+## ⚙️ Installation
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+Clone the repository
 
+```bash
+git clone https://github.com/komalpreetdev/project-management-app.git
 ```
+
+Go to project folder
+
+```bash
+cd project-management-app
+```
+
+Install dependencies
+
+```bash
+npm install
+```
+
+Run the application
+
+```bash
+npm run dev
+```
+
+---
+
+## 💡 Future Improvements
+
+- Redux Toolkit
+- Backend Integration
+- Notifications
+- Due Dates
+- Search & Filters
+- Team Collaboration
+- API Integration
+
+---
+
+## 🎯 What I Learned
+
+This project helped me strengthen my understanding of:
+
+- React Components
+- React Hooks
+- Context API
+- React Router
+- CRUD Operations
+- State Management
+- Local Storage
+- Kanban Board Implementation
+- Data Visualization using Recharts
+- Responsive Design
+- Component Reusability
+
+---
+
+## 👨‍💻 Author
+
+**Komalpreet Singh**
+
+- GitHub:
+https://github.com/komalpreetdev
+
+- LinkedIn:
+https://www.linkedin.com/in/komalpreet-singh-5402a8169/
+
+---
+
+## 📄 License
+
+This project is licensed under the MIT License.
