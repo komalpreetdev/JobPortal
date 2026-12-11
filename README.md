@@ -22,11 +22,11 @@ The application includes user authentication, job searching and filtering, compa
 
 ## Login
 
-<!-- ![Login](./screenshots/login.png) -->
+![Login](./screenshots/login.png)
 
 ## Register
 
-<!-- ![Login](./screenshots/register.png) -->
+![Login](./screenshots/register.png)
 
 ## All Jobs
 
