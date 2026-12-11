@@ -13,6 +13,8 @@ import SavedJobs from "./pages/SavedJobs";
 import Application from "./pages/Application";
 import MyProfile from "./pages/MyProfile";
 import MyApplications from "./pages/MyApplications";
+import Footer from './components/Footer'
+
 import { Route, Routes } from 'react-router-dom';
 
 function App() {
@@ -47,6 +49,8 @@ function App() {
        
 
       </Routes>
+
+       <Footer/>
 
 
 
