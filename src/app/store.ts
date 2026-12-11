@@ -1,14 +1,27 @@
 import { configureStore } from "@reduxjs/toolkit";
 import { persistReducer, persistStore } from "redux-persist";
-import storageModule from "redux-persist/lib/storage";
 
 import userReducer from "../features/auth/authSlice";
 import jobReducer from "../features/jobs/jobsSlice";
 import savedJobsReducer from "../features/savedJobs/savedSlice";
 import applicationReducer from "../features/applications/applySlice";
 
-const storage = storageModule.default;
+// Custom localStorage adapter
+const storage = {
+    getItem: (key: string): Promise<string | null> => {
+        return Promise.resolve(localStorage.getItem(key));
+    },
 
+    setItem: (key: string, value: string): Promise<void> => {
+        localStorage.setItem(key, value);
+        return Promise.resolve();
+    },
+
+    removeItem: (key: string): Promise<void> => {
+        localStorage.removeItem(key);
+        return Promise.resolve();
+    },
+};
 
 // Persistence configuration
 const persistConfig = {
@@ -29,7 +42,7 @@ const savedJobsPersistConfig = {
     whitelist: ["savedJobs"],
 };
 
-// Persist user reducer
+// Persist reducers
 const persistedUserReducer = persistReducer(
     persistConfig,
     userReducer
@@ -43,9 +56,9 @@ const persistedApplicationReducer = persistReducer(
 const persistedSavedJobsReducer = persistReducer(
     savedJobsPersistConfig,
     savedJobsReducer
+);
 
-)
-
+// Configure Redux Store
 export const store = configureStore({
     reducer: {
         user: persistedUserReducer,
@@ -71,5 +84,6 @@ export const store = configureStore({
 
 export const persistor = persistStore(store);
 
+// TypeScript types
 export type RootState = ReturnType<typeof store.getState>;
 export type AppDispatch = typeof store.dispatch;
