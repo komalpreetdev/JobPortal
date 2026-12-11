@@ -1,7 +1,6 @@
 import React, { useEffect, useState } from 'react'
 import searchBackImg from '../assets/home-back.png'
 import Search from '../components/Search'
-import Footer from '../components/Footer'
 import { FaBagShopping, FaFileCircleCheck, FaMapLocation } from 'react-icons/fa6';
 import { FaAngleRight, FaBuilding, FaHeart, FaMoneyBill, FaRocket, FaSearch, FaUser, FaUsers } from 'react-icons/fa';
 import { useDispatch, useSelector } from 'react-redux';
@@ -270,7 +269,7 @@ const Home = () => {
 
       </div>
 
-      <Footer/>
+     
 
 
     </>
