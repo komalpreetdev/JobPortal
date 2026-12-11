@@ -18,7 +18,7 @@ The application includes user authentication, job searching and filtering, compa
 
 ## Home Page
 
-<!-- ![Home](./screenshots/home.png) -->
+![Home](./screenshots/home.png)
 
 ## Login
 
