@@ -20,9 +20,13 @@ The application includes user authentication, job searching and filtering, compa
 
 <!-- ![Home](./screenshots/home.png) -->
 
-## Login & Register
+## Login
 
 <!-- ![Login](./screenshots/login.png) -->
+
+## Register
+
+<!-- ![Login](./screenshots/register.png) -->
 
 ## All Jobs
 
