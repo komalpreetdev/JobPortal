@@ -30,31 +30,31 @@ The application includes user authentication, job searching and filtering, compa
 
 ## All Jobs
 
-<!-- ![All Jobs](./screenshots/all-jobs.png) -->
+![All Jobs](./screenshots/allJobs.png)
 
 ## Companies
 
-<!-- ![Companies](./screenshots/companies.png) -->
+![Companies](./screenshots/companies.png)
 
 ## Job Details
 
-<!-- ![Job Details](./screenshots/job-details.png) -->
+![Job Details](./screenshots/jobDetails.png)
 
 ## Saved Jobs
 
-<!-- ![Saved Jobs](./screenshots/saved-jobs.png) -->
+![Saved Jobs](./screenshots/savedJobs.png)
 
 ## My Applications
 
-<!-- ![My Applications](./screenshots/my-applications.png) -->
+![My Applications](./screenshots/myApplications.png)
 
 ## My Profile
 
-<!-- ![My Profile](./screenshots/my-profile.png) -->
+![My Profile](./screenshots/myProfile.png)
 
 ## Mobile Responsive Design
 
-<!-- ![Mobile View](./screenshots/mobile-view.png) -->
+![Mobile View](./screenshots/mobileView.png)
 
 ---
 
