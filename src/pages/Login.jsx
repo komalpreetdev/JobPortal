@@ -95,6 +95,8 @@ const Login = () => {
 
               <form onSubmit={submitHandler} className=' p-5 lg:px-0 loginForm py-10 mx-auto w-90 lg:w-100'>
 
+                <div class="text-2xl font-bold text-center text-white pb-10 lg:hidden"> JobPortal</div>
+
                 <h2 className=' text-white text-xl mb-2 font-semibold'>Login</h2>
 
                 <p className='text-white text-sm mb-8' >Login to your account using your email and start searching your dream job!</p>
