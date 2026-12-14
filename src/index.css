@@ -1,1 +1,7 @@
 @import "tailwindcss";
+
+a[href^="mailto:"],
+a[href^="tel:"] {
+    text-decoration: none !important;
+    color: inherit !important;
+}
