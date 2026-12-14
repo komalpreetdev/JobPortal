@@ -28,7 +28,7 @@ const Login = () => {
       (user) => user.email.toLowerCase() === email.toLowerCase()
     )
 
-    if(!email || !password){
+    if (!email || !password) {
       alert("please fill all the fields");
       return;
     }
@@ -38,7 +38,7 @@ const Login = () => {
       return;
     }
 
-    
+
 
 
 
@@ -61,7 +61,7 @@ const Login = () => {
       )
     );
 
-    navigate(redirectPath , {replace : true});
+    navigate(redirectPath, { replace: true });
 
   };
 
@@ -73,23 +73,27 @@ const Login = () => {
     nav{
       display:none;
     }
+    footer
+      {
+          display: none;
+      }
       `}
       </style>
       <div>
 
-        <div className='flex h-screen'>
-          <div className='relative loginLeft flex-1 flex pt-25 justify-center bg-cover bg-center bg-no-repeat' style={{ backgroundImage: `url(${handshake})` }}>
-            <div className='innerLoginText text-center'>
+        <div className=' lg:flex h-screen'>
+          <div className='h-screen lg:h-auto relative loginLeft flex-1 flex pt-25 justify-center bg-cover bg-center bg-no-repeat' style={{ backgroundImage: `url(${handshake})` }}>
+            <div className='innerLoginText text-center hidden lg:block'>
               <h6 className='text-white text-sm mb-2 z-1 relative'>Find Your Dream Job</h6>
               <h2 className='text-white text-3xl font-bold z-1 relative leading-10'>Join Quality Contracts<br /> and Get Hired</h2>
             </div>
             <span className='absolute bg-black left-0 top-0 w-full h-full opacity-50'></span>
           </div>
-          <div className='loginForm bg-gradient-to-br from-[#0F172A] via-[#123B5D] to-[#0F766E] flex-1 flex items-center justify-center'>
+          <div className='absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 lg:static lg:translate-x-0 lg:translate-y-0 loginForm bg-linear-to-br from-[#0F172A] via-[#123B5D] to-[#0F766E] flex-1 flex items-center justify-center'>
 
             <div className='form-div'>
 
-              <form onSubmit={submitHandler} className='loginForm py-10  mx-auto w-100'>
+              <form onSubmit={submitHandler} className=' p-5 lg:px-0 loginForm py-10 mx-auto w-90 lg:w-100'>
 
                 <h2 className=' text-white text-xl mb-2 font-semibold'>Login</h2>
 
