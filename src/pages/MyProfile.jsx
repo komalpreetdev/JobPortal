@@ -25,8 +25,8 @@ const MyProfile = () => {
                 {
                     user&& (
                 <div className='editProfileDetails   mt-8 grid  grid-cols-1  lg:grid-cols-[30%_70%] xl:grid-cols-[30%_70%]'>
-                    <div className='text-center  lg:border-r-1 '>
-                        <img src={user.profilePhoto} className='w-40 m-auto h-40 rounded-full border ' />
+                    <div className='text-center  lg:border-r '>
+                        <img src={user.profilePhoto} className='w-40 m-auto h-40 object-cover rounded-full border ' />
                         <p className='text-black text-md font-semibold mt-2'>{user.name}</p>
                     </div>
 
