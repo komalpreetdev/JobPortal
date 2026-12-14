@@ -97,6 +97,8 @@ const Register = () => {
 
               <form onSubmit={registerSubmit} className='p-5 lg:px-0 loginForm py-10 lg:py-0 mx-auto w-90 lg:w-100'>
 
+                <div class="text-2xl font-bold text-center text-white pb-10 lg:hidden"> JobPortal</div>
+
                 <h2 className=' text-white text-xl mb-2 font-semibold'>Register</h2>
 
                 <p className='text-white text-sm mb-4' >Create your account and take the first step towards your dream job!</p>
