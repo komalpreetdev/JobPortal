@@ -93,7 +93,7 @@ const Login = () => {
 
             <div className='form-div'>
 
-              <form onSubmit={submitHandler} className=' p-5 lg:px-0 loginForm py-10 mx-auto w-90 lg:w-100'>
+              <form onSubmit={submitHandler} className=' p-5 lg:px-0 loginForm py-7 mx-auto w-90 lg:w-100'>
 
                 <div class="text-2xl font-bold text-center text-white pb-10 lg:hidden"> JobPortal</div>
 
