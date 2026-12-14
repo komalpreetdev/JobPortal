@@ -96,8 +96,8 @@ const Register = () => {
                 <p className='text-white text-sm mb-4' >Create your account and take the first step towards your dream job!</p>
 
 
-                <div className='relative mb-4 profilePhoto h-18 w-18 m-auto rounded-full border-red-50 border-2'>
-                  <img src={profile} className='rounded-full' />
+                <div className='relative  mb-4 profilePhoto h-18 w-18 m-auto rounded-full border-red-50 border-2'>
+                  <img src={profile} className='rounded-full h-17 w-17 object-cover' />
                   <FaPlus className='text-white border-2 border-white bg-black rounded-full h-5 w-5 p-1 absolute right-0 bottom-0' />
                   <input type='file'
                     onChange={(event) => {
