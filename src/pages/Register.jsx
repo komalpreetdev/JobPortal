@@ -58,6 +58,12 @@ const Register = () => {
 
     alert("user registered successfully");
 
+    setProfile(userImg);
+    setName("");
+    setEmail("");
+    setPassword("");
+    setConfirmPassword("");
+
   }
 
   return (
