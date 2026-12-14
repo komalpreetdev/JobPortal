@@ -46,7 +46,7 @@ const EditProfile = ({ onClose }) => {
 
                         <form onSubmit={profileUpdate}>
                             <div className='relative mb-4 profilePhoto h-18 w-18 m-auto rounded-full border-red-50 border-2'>
-                                <img src={editProfilePhoto} className='rounded-full' />
+                                <img src={editProfilePhoto} className='rounded-full h-18 w-18 object-cover' />
                                 <FaPlus className='text-white border-2 border-white bg-black rounded-full h-5 w-5 p-1 absolute right-0 bottom-0' />
                                 <input type='file' accept="image/*" onChange={(event) => {
                                     const file = event.target.files[0];
