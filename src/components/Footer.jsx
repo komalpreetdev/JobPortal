@@ -32,7 +32,7 @@ const Footer = () => {
                     <div >
                         <h4 className='pb-2 font-semibold'>Contact Us</h4>
                         <ul className='text-sm text-gray-300 leading-loose'>
-                            <li className=' flex items-center gap-2  w-fit'><FaEnvelope className='text-emerald-400'/> support@jobportal.com</li>
+                            <li className=' flex items-center gap-2 no-underline  w-fit'><FaEnvelope className='text-emerald-400'/> support@jobportal.com</li>
                             <li className=' flex items-center gap-2  w-fit'><FaMobile  className='text-emerald-400'/> +91 XXXXX XXXXX</li>
                             <li className=' flex items-center gap-2  w-fit'><FaLocationArrow  className='text-emerald-400'/> New Delhi</li>
                         </ul>
